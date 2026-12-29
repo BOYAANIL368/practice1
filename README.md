@@ -1,1 +1,1 @@
-# practice1
+Learning Git collaboration with multiple developers.
